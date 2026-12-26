@@ -19,9 +19,9 @@ My work and learning focus on **Generative AI, Agentic AI, backend engineering, 
 **Tools & Platforms:** Docker, Git, GitHub
 
 ### Featured Projects
-
 | Project | Description |
 |---|---|
+| [AI Invoice Auditor](#) | Infosys training capstone project exploring AI-powered invoice auditing, discrepancy detection, and RAG-based assistance. |
 | [LightFormer](https://github.com/Vinayp-dev/LightFormer) | Lightweight transformer architectures for space debris detection. |
 | [MYOLO](https://github.com/Vinayp-dev/MYOLO) | Exploration of memory-based context for object detection. |
 | [AI-Agent](https://github.com/Vinayp-dev/AI-Agent) | CSV research assistant with web research and AI-powered summaries. |
